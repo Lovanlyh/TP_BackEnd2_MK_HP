@@ -71,9 +71,8 @@ final class F1Fixtures extends Fixture implements FixtureGroupInterface
                     $firstName,
                     'Démo ' . ($i + 1),
                     $start,
-                    $j < 2 ? Driver::TITULAIRE : Driver::RESERVISTE,
+                    $j < 2 ? 'titulaires' : 'reservistes',
                     $team,
-                    2026,
                 );
                 $manager->persist($driver);
 
