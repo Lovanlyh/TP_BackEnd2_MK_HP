@@ -1,0 +1,6 @@
+/.env.local
+/.env.local.php
+/.env.*.local
+/config/jwt/*.pem
+/vendor/
+/var/
