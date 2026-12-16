@@ -1,1 +1,7 @@
-{}
+api_login_check:
+    path: /api/login_check
+    methods: [POST]
+
+user_controller:
+    resource: ../src/Controller/UserController.php
+    type: attribute
