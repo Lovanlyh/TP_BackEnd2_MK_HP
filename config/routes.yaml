@@ -5,3 +5,9 @@ api_login_check:
 user_controller:
     resource: ../src/Controller/UserController.php
     type: attribute
+
+api_controllers:
+    resource:
+        path: ../src/Controller/Api/
+        namespace: App\Controller\Api
+    type: attribute
